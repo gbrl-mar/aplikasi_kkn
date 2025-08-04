@@ -1,0 +1,36 @@
+name: aplikasi_kkn
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1 # Untuk mendapatkan lokasi path database
+  path: ^1.8.3 # Untuk manipulasi path file
+  image_picker: ^1.0.4
+  intl: ^0.18.1 # Untuk format tanggal
+  pdf: ^3.10.4
+  printing: ^5.11.1
+  csv: ^5.1.1 
+  permission_handler: ^11.0.1 
+  file_picker: ^6.1.1
+  share_plus: ^7.0.2
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: 0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icons.jpg"
+
+flutter:
+  uses-material-design: true
